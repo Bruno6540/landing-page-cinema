@@ -1,0 +1,8 @@
+.classificacao-indicativa {
+    background-color: var(--cor-faixa-etaria-livre);
+    color: var(--cor-texto);
+    padding: var(--padding-xs) var(--padding-s);
+    border-radius: 0.25rem;
+    font-weight: 700;
+    font-size: var(--font-size-s);
+}

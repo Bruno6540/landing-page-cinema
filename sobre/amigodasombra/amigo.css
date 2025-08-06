@@ -1,0 +1,157 @@
+.banner__amigo {
+    padding: var(--padding-l) var(--padding-s);
+    background-color: var(--cor-de-fundo-footer);
+    color: var(--cor-texto-claro);
+}
+
+.banner__amigo-container {
+    max-width: var(--max-width-block);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--gap-l);
+    align-items: stretch;
+    flex-flow: row wrap;
+}
+
+.banner__amigo-poster {
+    flex: 0 0 300px;
+    max-width: 100%;
+}
+
+.banner__amigo-poster img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: var(--box-shadow-card);
+}
+
+.banner__amigo-info {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-s);
+    font-family: var(--fonte-texto);
+}
+
+.banner__amigo-classificacao {
+    display: flex;
+    gap: var(--gap-s);
+    align-items: center;
+    font-size: var(--font-size-m);
+    font-weight: 600;
+}
+
+.classificacao-indicativa {
+    background-color: var(--cor-faixa-etaria-medio);
+    color: var(--cor-texto-claro);
+    padding: var(--padding-xs) var(--padding-s);
+    border-radius: 0.25rem;
+    font-weight: 700;
+    font-size: var(--font-size-s);
+}
+
+.duracao {
+    font-size: var(--font-size-s);
+}
+
+.banner__amigo-generos {
+    font-size: var(--font-size-s);
+    color: var(--cor-texto-claro);
+    font-weight: 500;
+}
+
+.banner__amigo-sinopse p {
+    font-size: var(--font-size-s);
+    line-height: var(--line-height-m);
+    max-width: 100%;
+    color: var(--cor-texto-claro);
+}
+
+.banner__amigo-sessoes {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    background-color: var(--cor-de-fundo-footer);
+    margin-top: var(--margin-l);
+    padding: var(--padding-m) var(--padding-l);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    
+}
+
+.sessoes__titulo {
+    font-family: var(--fonte-titulo);
+    font-size: var(--font-size-l);
+    color: var(--cor-texto-claro);
+    text-align: center;
+}
+
+.sessoes__grupo {
+    background-color: var(--cor-de-fundo-footer);
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-xs);
+    text-align: center;
+    align-items: center;
+    padding-bottom: 1rem;
+}
+
+.sessoes__sala {
+    font-weight: 600;
+    font-size: var(--font-size-m);
+    color: var(--cor-texto-destaque);
+}
+
+.sessoes__horarios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gap-s);
+}
+
+.sessoes__horario {
+    color: var(--cor-texto-destaque);
+    border: var(--cor-texto-destaque);
+    border-radius: 8px;
+    padding: var(--padding-xs) var(--padding-s);
+    font-size: var(--font-size-s);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sessoes__horario:hover {
+    background-color: var(--cor-texto-destaque);
+    color: var(--cor-texto-claro);
+}
+
+@media (max-width: 768px) {
+  .banner__amigo-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .banner__amigo-info {
+    align-items: center;
+  }
+
+  .banner__amigo-generos,
+  .banner__amigo-classificacao,
+  .banner__amigo-sinopse p {
+    text-align: center;
+  }
+
+  .banner__amigo-poster {
+    max-width: 80%;
+  }
+
+  .banner__amigo-info {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+}

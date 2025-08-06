@@ -1,0 +1,9 @@
+.classificacao-indicativa {
+    background-color: var(--cor-faixa-etaria-maior);
+    border: solid 1px;
+    color: var(--cor-texto-claro);
+    padding: var(--padding-xs) var(--padding-s);
+    border-radius: 0.25rem;
+    font-weight: 700;
+    font-size: var(--font-size-s);
+}
